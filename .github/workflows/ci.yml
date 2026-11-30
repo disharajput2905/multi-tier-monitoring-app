@@ -4,11 +4,12 @@ name: Multi-Tier App CI
 on:
   push:
     branches:
+      - main
       - day1-stability
   pull_request:
     branches:
+      - main
       - day1-stability
-
 permissions:
   contents: read
 

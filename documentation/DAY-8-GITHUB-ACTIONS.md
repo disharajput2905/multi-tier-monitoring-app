@@ -12,8 +12,8 @@ Created:
 
 Configured the workflow to trigger on:
 
-- Pushes to `day1-stability`
-- Pull requests targeting `day1-stability`
+- Pushes to `main` and `day1-stability`
+- Pull requests targeting `main` and `day1-stability`
 
 ## 3. CI Pipeline Stages
 
@@ -40,6 +40,8 @@ Successfully executed the GitHub Actions workflow on `day1-stability`.
 - Initial pipeline completed successfully.
 - Updated checkout action from v4 to v7 following a Node.js 20 deprecation warning.
 - Subsequent workflow run completed successfully with a green status.
+- Updated workflow triggers to include `main` as the primary branch.
+- The updated `main` trigger will be verified after pushing the changes.
 
 ## 6. Outcome
 
